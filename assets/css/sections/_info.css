@@ -1,0 +1,156 @@
+/* Info Sections */
+.info-sections {
+  padding: 140px 0;
+  background: #F3FFE3;
+}
+
+/* Row 1: Section Header */
+.info-header {
+  text-align: left;
+  margin-bottom: 80px;
+  max-width: 600px;
+}
+
+.info-header h2 {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--text-dark);
+  margin-bottom: 24px;
+}
+
+.info-header p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--text-dark);
+  margin: 0;
+}
+
+/* Info Rows */
+.info-row {
+  display: grid;
+  grid-template-columns: 55% 45%;
+  gap: 80px;
+  align-items: center;
+  margin-bottom: 80px;
+}
+
+.info-row.reverse {
+  grid-template-columns: 45% 55%;
+}
+
+/* Content Styling */
+.info-content {
+  padding: 0 60px;
+}
+
+.info-content h3 {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--text-dark);
+  margin-bottom: 16px;
+}
+
+.info-content p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text-dark);
+  margin-bottom: 24px;
+}
+
+.info-link {
+  color: var(--text-dark);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.info-link:hover {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+/* Image Styling */
+.info-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.info-image img {
+  width: 100%;
+  height: 540px;
+  object-fit: cover;
+  border-radius: 12px;
+  aspect-ratio: 1;
+}
+
+.image-placeholder {
+  width: 100%;
+  height: 300px;
+  background: white;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.image-placeholder::before {
+  content: '';
+  width: 60px;
+  height: 60px;
+  background: #f0f0f0;
+  border-radius: 8px;
+  position: absolute;
+}
+
+.image-placeholder::after {
+  content: '';
+  width: 24px;
+  height: 24px;
+  background: #d0d0d0;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .info-sections {
+    padding: 80px 0;
+  }
+
+  .info-header {
+    margin-bottom: 60px;
+    text-align: center;
+  }
+
+  .info-header h2 {
+    font-size: 36px;
+  }
+
+  .info-header p {
+    font-size: 16px;
+  }
+
+  .info-row {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    margin-bottom: 60px;
+    text-align: center;
+  }
+
+  .info-content h3 {
+    font-size: 28px;
+  }
+
+  .info-image img,
+  .image-placeholder {
+    height: 250px;
+  }
+}

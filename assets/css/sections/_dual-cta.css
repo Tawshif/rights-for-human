@@ -1,0 +1,253 @@
+/* Dual CTA Sections */
+
+/* Main container for dual CTA sections */
+.dual-cta-section {
+  padding: 140px 0;
+  background: var(--bg-white);
+}
+
+/* Section Header */
+.dual-cta-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 80px;
+  gap: 40px;
+}
+
+.dual-cta-header .section-title {
+  margin: 0;
+  text-align: left;
+}
+
+/* Container for CTA cards */
+.dual-cta-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+}
+
+/* Base CTA card styles */
+.cta-card {
+  background: #f8f9fa;
+  border-radius: 4px;
+  padding: 40px;
+  transition: all 0.3s ease;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.cta-card:hover {
+  transform: translateY(-4px);
+}
+
+/* CTA Card Internal Components */
+
+/* Icon container */
+.cta-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  background: var(--primary-color);
+  border-radius: 4px;
+  margin-bottom: 24px;
+  flex-shrink: 0;
+  transition: all 0.3s ease;
+}
+
+.cta-icon svg {
+  width: 32px;
+  height: 32px;
+  stroke-width: 2;
+  color: var(--accent-color);
+}
+
+/* Content container */
+.cta-content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+/* CTA Title */
+.cta-title {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 16px;
+  color: var(--text-dark);
+}
+
+/* CTA Description */
+.cta-description {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  color: var(--text-dark);
+  flex-grow: 1;
+}
+
+/* CTA Button */
+.dual-cta-section .cta-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 18px 32px;
+  margin-top: 32px;
+  font-size: 18px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  background: var(--primary-color);
+  color: var(--accent-color);
+  border: 2px solid var(--primary-color);
+  border-radius: 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.dual-cta-section .cta-button:hover {
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+.dual-cta-section .cta-button svg {
+  width: 20px;
+  height: 20px;
+  transition: transform 0.3s ease;
+}
+
+.dual-cta-section .cta-button:hover svg {
+  transform: translateX(4px);
+}
+
+/* CTA Benefits List */
+.cta-benefits {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex-grow: 1;
+}
+
+.cta-benefits li {
+  position: relative;
+  padding-left: 24px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #666;
+}
+
+.cta-benefits li:last-child {
+  margin-bottom: 0;
+}
+
+.cta-benefits li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+/* Enhanced hover effects for the entire card */
+.cta-card:hover .cta-icon {
+  background: var(--primary-dark);
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+  .dual-cta-section {
+    padding: 80px 0;
+  }
+
+  .dual-cta-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    margin-bottom: 60px;
+  }
+
+  .dual-cta-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .dual-cta-header .section-title {
+    font-size: 48px;
+  }
+
+  .cta-card {
+    padding: 32px;
+  }
+
+  .cta-title {
+    font-size: 28px;
+  }
+
+  .cta-icon {
+    width: 64px;
+    height: 64px;
+  }
+
+  .cta-icon img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .cta-icon svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .dual-cta-section .cta-button {
+    padding: 16px 24px;
+    font-size: 16px;
+    margin-top: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .dual-cta-header .section-title {
+    font-size: 36px;
+  }
+
+  .cta-card {
+    padding: 24px;
+  }
+
+  .cta-title {
+    font-size: 24px;
+  }
+
+  .cta-description {
+    font-size: 14px;
+  }
+
+  .dual-cta-section .cta-button {
+    padding: 14px 20px;
+    font-size: 14px;
+    margin-top: 20px;
+  }
+
+  .dual-cta-section .cta-button svg {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+/* Focus states for accessibility */
+.dual-cta-section .cta-button:focus {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}

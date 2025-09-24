@@ -1,0 +1,17 @@
+:root {
+  --amnesty-yellow: var(--primary-color);
+  --amnesty-black: #000000;
+  --primary-color: #87e64b;
+  --primary-dark: #6bc93a;
+  --accent-color: #000;
+  --text-dark: #2c3e50;
+  --text-light: #f7f7fa;
+  --bg-light: #f8f9fa;
+  --bg-white: #ffffff;
+  --border-light: #f4f4f4;
+  --shadow-light: 0 2px 10px rgba(0, 0, 0, 0.08);
+  --shadow-medium: 0 4px 20px rgba(0, 0, 0, 0.12);
+  --shadow-heavy: 0 8px 30px rgba(0, 0, 0, 0.15);
+  --container: 1400px;
+  --border-radius: 8px;
+}
